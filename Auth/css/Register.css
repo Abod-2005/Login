@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;  /* نوع الخط */
+}
+
+/* خلفية الصفحة */
+body {
+    min-height: 100vh;                                                                     /* بتخلي ارتفاع الصفحة كامل الشاشة */
+    display: flex;                                                                         /* استخدام Flexbox */
+    justify-content: center;                                                               /* بتخلي المحتوى أفقي بالنص */
+    align-items: center;                                                                   /* بتخلي المحتوى عمودي بالنص */
+     background: linear-gradient(135deg, #ff0080, #7928ca, #2afadf);    /* خلفية متدرجة */
+}
+
+/* الحاوية الرئيسية  */
+.register-container {
+    width: 100%;                 /* العرض كامل */
+    max-width: 1000px;           /* أقصى عرض للصفحة */
+}
+
+.card-header {
+    display: flex;               /* ترتيب العناصر جنب بعض */
+    align-items: center;         /* توسيط عمودي للعناصر */
+    gap: 15px;                   /* مسافة بين الشعار والعنوان */
+    color: #fff;                 /* لون النص أبيض */
+    margin-bottom: 20px;         /* مسافة أسفل  */
+}
+
+/* تنسيق صورة الشعار */
+.card-header img {
+    width: 60px;              
+    height: 60px;               
+    border-radius: 50%;          
+    background: #fff;           
+    padding: 5px;                
+}
+
+/* كرت التسجيل الذي يحتوي على الفورم */
+.register-card {
+    background: rgba(255,255,255,0.15); /* خلفية شفافة */
+    backdrop-filter: blur(12px);        /* تأثير الزجاج  */
+    border-radius: 20px;                /* تدوير الزوايا */
+    padding: 35px;                      /* مسافة داخلية */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3); /* ظل للكرت */
+    color: #fff;                        /* لون النص أبيض */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* تقسيم الفورم إلى عمودين */
+.form-grid {
+    display: grid;               /* استخدام Grid */
+    grid-template-columns: 1fr 1fr; /* عمودين متساويين */
+    gap: 40px;                   /* مسافة بين العمودين */
+}
+
+/* عناوين الأقسام داخل الفورم */
+.form-section h2 {
+    margin-bottom: 20px;         /* مسافة أسفل العنوان */
+    border-bottom: 2px solid #fff; /* خط أسفل العنوان */
+    padding-bottom: 8px;         /* مسافة بين النص والخط */
+}
+
+/* تنسيق عناوين الحقول  */
+label {
+    display: block;              /* كل عنوان بسطر */
+    margin: 15px 0 8px;          /* مسافة أعلى وأسفل */
+    font-size: 14px;             /* حجم الخط */
+}
+
+/* حاوية حقول الإدخال */
+.input-box {
+    position: relative;          /* للسماح بوضع الأيقونة */
+    width: 100%;                 /* عرض كامل */
+    height: 55px;                /* ارتفاع الحقل */
+    margin: 15px 0;              /* مسافة أعلى وأسفل */
+}
+
+/* تنسيق حقول الإدخال */
+.input-box input {              /*نفس صفحه الاولي*/
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.35);
+    border-radius: 40px;
+    padding: 0 50px 0 20px;
+    font-size: 15px;
+    color: #fff;
+    outline: none;
+}
+/*هاي للون الكلام الافتراضي  */
+.input-box input::placeholder {
+    color: rgba(255,255,255,0.8);
+}
+
+/* أيقونة العين */
+.input-box .material-symbols-outlined {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);     /*تقوم بتحريك العنصر إلى الأعلى بمقدار 50% من ارتفاعه الخاص*/
+    cursor: pointer;       /* مؤشر يد عند المرور */
+    color: #fff;
+    font-size: 22px;
+}
+
+/* زر التسجيل */
+.register-btn {
+    width: 100%;
+    margin-top: 30px;
+    padding: 14px;
+    border-radius: 40px;   /* حواف دائرية */
+    border: none;          /* بدون إطار */
+    font-size: 16px;        /*حجم الخط*/
+    font-weight: 600;        /* سمك الخط */
+    cursor: pointer;       /* مؤشر يد */
+    background: #fff;
+    color: #333;
+    transition: 0.3s;    /* حركة اناعمة */
+    opacity: 0.75;
+}
+
+.register-btn:hover {
+    background: #f0f0f0;         /* لون ابيض افتح */
+    transform: translateY(-2px);  /* حركة للأعلى */
+}
+
+/* نص تسجيل الدخول */
+.login-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login-text a {
+    color: #fff;
+    font-weight: 600;             /* خط عريض */
+    text-decoration: underline;   /* خط عند المرور */
+}
+.register-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+}
+
+.logo-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+}
+/* الشاشات الصغيرة */
+@media (max-width: 767px) {
+    body {
+        align-items: flex-start; /* لمنع الضغط العمودي */
+        padding-top: 40px;
+    }
+    .main-box {
+        flex-direction: column;  /* عمود واحد */
+        align-items: center;
+        gap: 20px;
+    }
+    .logo-section {
+        width: 90%;
+        height: auto;
+        padding: 30px 20px;
+    }
+    .wrapper {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
+
+/* الشاشات الكبير */
+@media (min-width: 992px) {
+    .main-box {
+        flex-direction: row;     /* عمودين */
+    }
+}/*لما تدعس علي الانبوت*/
+.input-box input:focus {
+    border: 2px solid rgb(200, 4, 240);
+    box-shadow: 0 0 15px rgba(238, 172, 238, 0.3);
+}

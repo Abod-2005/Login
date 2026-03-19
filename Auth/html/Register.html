@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="icon" href="../images/1.webp"> 
+    <link rel="stylesheet" href="../css/Register.css">
+    <link rel="stylesheet" href="../css/dark-mode.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+    <!-- زر تبديل الوضع -->
+    <div class="theme-toggle" id="themeToggle">
+        <span class="material-symbols-outlined">dark_mode</span>
+    </div>
+<div class="register-container">
+    <!-- العنوان -->
+    <div class="card-header">
+        <img src="../images/1.webp" alt="logo">
+        <h1>Welcome to Abod Company</h1>
+    </div>
+    <div class="register-card">
+
+        <form>
+
+            <div class="form-grid">
+
+                <!-- الجهه اليسري -->
+                <div class="form-section">
+                    <h2>Personal Information</h2>
+
+                    <label>Full Name</label>
+                    <div class="input-box">
+                        <input type="text" placeholder="Enter your full name">
+                    </div>
+
+                    <label>Username</label>
+                    <div class="input-box">
+                        <input type="text" placeholder="Choose a username">
+                    </div>
+                </div>
+
+                <!-- الجهه اليمني -->
+                <div class="form-section">
+                    <h2>Account Information</h2>
+
+                    <label>Email</label>
+                    <div class="input-box">
+                        <input type="email" placeholder="example@email.com">
+                    </div>
+
+                    <label>Password</label>
+                    <div class="input-box">
+                        <input type="password" id="passwordField" placeholder="Enter password">
+                        <span class="material-symbols-outlined toggle" id="togglePassword" style="cursor: pointer;">visibility_off</span>
+                    </div>
+
+                    <label>Confirm Password</label>
+                    <div class="input-box">
+                        <input type="password" id="confirmPasswordField" placeholder="Confirm password">
+                        <span class="material-symbols-outlined toggle" id="toggleConfirmPassword" style="cursor: pointer;">visibility_off</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Submit -->
+            <button class="register-btn">Register</button>
+
+            <p class="login-text">
+                Already have an account? <a href="login.html">Login</a>
+            </p>
+
+        </form>
+    </div>
+</div>
+<script>
+// Dark Mode Toggle
+const themeToggle = document.getElementById('themeToggle');
+const themeIcon = themeToggle.querySelector('.material-symbols-outlined');
+
+// التحقق من الوضع المحفوظ
+if (localStorage.getItem('theme') === 'dark') {
+    document.body.classList.add('dark-mode');
+    themeIcon.textContent = 'light_mode';
+}
+
+themeToggle.addEventListener('click', function() {
+    document.body.classList.toggle('dark-mode');
+    
+    if (document.body.classList.contains('dark-mode')) {
+        themeIcon.textContent = 'light_mode';
+        localStorage.setItem('theme', 'dark');
+    } else {
+        themeIcon.textContent = 'dark_mode';
+        localStorage.setItem('theme', 'light');
+    }
+});
+
+    // تفعيل العين لحقل Password
+    const togglePassword = document.getElementById('togglePassword');
+    const passwordField = document.getElementById('passwordField');
+
+    togglePassword.addEventListener('click', function() {
+        const type = passwordField.getAttribute('type') === 'password' ? 'text' : 'password';
+        passwordField.setAttribute('type', type);
+        this.textContent = type === 'text' ? 'visibility' : 'visibility_off';
+    });
+
+    // تفعيل العين لحقل Confirm Password
+    const toggleConfirmPassword = document.getElementById('toggleConfirmPassword');
+    const confirmPasswordField = document.getElementById('confirmPasswordField');
+
+    toggleConfirmPassword.addEventListener('click', function() {
+        const type = confirmPasswordField.getAttribute('type') === 'password' ? 'text' : 'password';
+        confirmPasswordField.setAttribute('type', type);
+        this.textContent = type === 'text' ? 'visibility' : 'visibility_off';
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+* {
+    margin: 0;                
+    padding: 0;                
+    box-sizing: border-box;    
+    font-family: "Poppins", sans-serif; /* نوع الخط */
+}
+/* خلفية الصفحة */
+body {
+    min-height: 100vh;                                                                     /* بتخلي ارتفاع الصفحة كامل الشاشة */
+    display: flex;                                                                         /* استخدام Flexbox */
+    justify-content: center;                                                               /* بتخلي المحتوى أفقي بالنص */
+    align-items: center;                                                                   /* بتخلي المحتوى عمودي بالنص */
+    background: linear-gradient(135deg, #ff0080, #7928ca, #2afadf);
+}
+/* تنسيق المربعين */
+.main-box {
+    display: flex;            
+    gap: 30px;                                                         /* المسافة بين الصندوقين */
+}
+
+/* تنسيق مربع الترحيب */
+.logo-section {
+    width: 380px;             
+    height: 480px;             
+    background: rgba(255, 255, 255, 0.15);                          /* خلفية شفافة */
+    backdrop-filter: blur(12px);                                      /* تأثير الزجاج  */
+    border-radius: 20px;                                              /* زوايا دائريه*/
+    padding: 40px 30px;        
+    color: #fff;                                                    /* لون النص أبيض */
+    text-align: center;                                               /* توسيط النص */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);                        /* ظل للصندوق */
+    display: flex;                                                    /* Flexbox داخلي */
+    flex-direction: column;                                           /* بترتب العناصر عمودي */
+    justify-content: center;                                          /* بتخلي بالنص عمودي */
+}
+
+/*  الشعار  */
+.logo {
+    width: 160px;             
+    height: 160px;            
+    background: #fff;         
+    border-radius: 50%;                                                /* بتخلي شكلها مدور كامل*/
+    display: flex;                                                     /* بتوسط الصوره داخل الدائره*/
+    align-items: center;                                               /* توسيط عمودي للصورة */
+    justify-content: center;                                           /* توسيط أفقي للصورة */
+    margin: 0 auto 20px;                                               /* توسيط الدائرة وإضافة مسافة أسفلها */
+    overflow: hidden;                                                  /* بتشيل أي جزء خارج الدائرة */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);                        /* ظل للدائرة */
+}
+
+/* تنسيق الصورة داخل الدائرة */
+.logo img {
+    width: 75%;                
+    height: 75%;              
+    object-fit: contain;                                               /* منع تشويه الصورة */
+    background: transparent;                                           /* بدون خلفية */
+}
+
+/* العنوان  */
+.logo-section h2 {
+    font-size: 32px;                                                   /* حجم العنوان */
+    margin-bottom: 15px;                                               /* مسافة يلي تحت العنوان */
+}
+
+/* نص الوصف يلي تحت العنوان */
+.logo-section p {
+    font-size: 15px;         
+    line-height: 1.6;                                                  /* ارتفاع السطر */
+    opacity: 0.9;                                                      /* شفافية خفيفة للنص */
+}
+
+/* مربع تسجيل الدخول */
+.wrapper {
+    width: 420px;             
+    background: transparent;                                           /* خلفية شفافة */
+    border: 2px solid rgba(255,255,255,.2);                          /* إطار شفاف */
+    color: #fff;                                                     /* لون النص أبيض */
+    border-radius: 20px;                                               /*حواف دائريه*/
+    padding: 30px 40px;                                                /* مسافة داخلية */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);                         /* ظل */
+}
+
+/* العنوان Login */
+.wrapper h1 {
+    font-size: 36px;           
+    text-align: center;                                                /* توسيط النص */
+    margin-bottom: 20px;                                               /* مسافة يلي تحت العنوان */
+}
+
+/*  حقول الإدخال */
+.input-box {
+    position: relative;                                                /* للسماح بوضع الأيقونة */
+    width: 100%;                                                       /* كامل العرض */
+    height: 50px;                                                      /* ارتفاع الحقل */
+    margin: 30px 0;                                                    /* مسافة أعلى وأسفل */
+}
+
+/* تنسيق حقول الإدخال */
+.input-box input {
+    width: 100%;                                                       /* عرض كامل */
+    height: 100%;                                                      /* ارتفاع كامل */
+    background: transparent;                                           /* خلفية شفافة */
+    border: 2px solid rgba(255,255,255,0.2);                         /* إطار شفاف */
+    border-radius: 40px;                                               /* حواف دائرية */
+    font-size: 16px;                                                   /* حجم الخط */
+    color: #fff;                                                     /* لون النص */
+    padding: 20px 45px 20px 20px;                                      /* مسافة داخلية */
+    outline: none;                                                     /* إزالة الإطار عند التركيز */
+}
+
+/*هاي للون الكلام الافتراضي يلي هو الايميل و الباسورد */
+.input-box input::placeholder {
+    color: rgba(255,255,255,0.7);                                   /* لون أفتح */
+}
+
+/* أيقونةالعين */
+.material-symbols-outlined {
+    position: absolute;       
+    right: 20px;               
+    top: 50%;                  
+    transform: translateY(-50%);                                        /*تقوم بتحريك العنصر إلى الأعلى بمقدار 50% من ارتفاعه الخاص*/
+    cursor: pointer;                                                   /* مؤشر يد عند المرور */
+}
+
+/* قسم Remember me و Forgot password */
+.remember-forgot {
+    display: flex;                                                     /* عرض العناصر جنب بعض */
+    justify-content: space-between;                                    /* مسافة بين العناصر */
+    font-size: 14px;                                                   /* حجم الخط */
+    margin-bottom: 15px;                                               /* مسافة أسفل */
+}
+
+/* رابط Forgot password */
+.remember-forgot a {
+    color: #fff;                                                      /* لون أبيض */
+    text-decoration: none;                                              /* بدون خط */
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;                                         /* خط عند المرور علي الرابط*/
+}
+
+/* زر تسجيل الدخول */
+.btn {
+    width: 100%;               
+    height: 45px;             
+    background: #fff;         
+    border: none;                                                      /* بدون إطار */
+    border-radius: 40px;                                               /* حواف دائرية */
+    font-size: 16px;           
+    font-weight: 600;                                                  /* سمك الخط */
+    cursor: pointer;                                                   /* مؤشر يد */
+    transition: 0.3s;                                                 
+    opacity: 0.75;
+}
+
+/* حركه عند المرور على الزر */
+.btn:hover {
+    background: #f0f0f0;                                               /* لون ابيض افتح */
+    transform: translateY(-2px);                                         /* حركة للأعلى */
+}
+
+/* رابط التسجيل */
+.register-link {
+    text-align: center;      
+    margin-top: 20px;         
+}
+
+.register-link a {
+    color: #fff;              
+    font-weight: 600;                                                       /* خط عريض */
+    text-decoration: none;                                                  /* بدون خط */
+}
+
+.register-link a:hover {
+    text-decoration: underline;                                             /* خط عند المرور */
+}
+/*بتخلي المربعين لما تدعس عليها يطلعوا لفوق*/
+.wrapper:hover,
+.logo-section:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* الشاشات الصغيرة */
+@media (max-width: 767px) {
+    body {
+        align-items: flex-start; /* لمنع الضغط العمودي */
+        padding-top: 40px;
+    }
+    .main-box {
+        flex-direction: column;  /* عمود واحد */
+        align-items: center;
+        gap: 20px;
+    }
+    .logo-section {
+        width: 90%;
+        height: auto;
+        padding: 30px 20px;
+    }
+    .wrapper {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
+
+/* الشاشات الكبير */
+@media (min-width: 992px) {
+    .main-box {
+        flex-direction: row;     /* عمودين */
+    }
+}
+/*هدول عشان الكلام يطلع فوق الinput */
+
+/*لما تدعس علي الانبوت*/
+.input-box input:focus {
+    border: 2px solid rgb(200, 4, 240);
+    box-shadow: 0 0 15px rgba(238, 172, 238, 0.3);
+}
+/*بتكبر حجم الشيك بوك*/
+.remember-forgot label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+ /* تنسيق الـ label */
+.input-box label {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255,255,255,0.7);
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+        
+/* عند التركيز أو عند وجود قيمة */
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 15px;
+    font-size: 12px;
+    color: #fff;
+    background: transparent;
+    padding: 0 5px;
+    border-radius: 3px;
+}        
+/* إخفاء الـ placeholder */
+.input-box input::placeholder {
+    opacity: 0;
+}

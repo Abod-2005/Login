@@ -1,0 +1,240 @@
+/* زر الدارك مود */
+.theme-toggle {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1) rotate(20deg);
+    background: rgba(255, 255, 255, 0.35);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.theme-toggle .material-symbols-outlined {
+    font-size: 30px;
+    color: #fff;
+    position: static;
+    transform: none;
+    transition: transform 0.3s ease;
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+/* الوضع الداكن */
+body.dark-mode {
+    background: linear-gradient(135deg, #0000007a, #332c7a, #000000);
+}
+
+/* المربعات الرئيسية */
+body.dark-mode .logo-section,
+body.dark-mode .wrapper {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* دائرة الشعار */
+body.dark-mode .logo {
+    background: #FFF;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* حقول الإدخال */
+body.dark-mode .input-box input {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+body.dark-mode .input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+body.dark-mode .input-box input:focus {
+    border-color: rgb(138, 43, 226);
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* الـ Labels المتحركة */
+body.dark-mode .input-box label {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+body.dark-mode .input-box input:focus + label,
+body.dark-mode .input-box input:not(:placeholder-shown) + label {
+    color: rgb(138, 43, 226);
+}
+
+/* الأزرار */
+body.dark-mode .btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+body.dark-mode .btn:hover {
+    background: linear-gradient(135deg, #764ba2, #667eea);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+/* زر الرجوع */
+body.dark-mode .back-btn {
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+body.dark-mode .back-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* زر الدارك مود في الوضع الداكن */
+body.dark-mode .theme-toggle {
+    background: rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+body.dark-mode .theme-toggle:hover {
+    background: rgba(0, 0, 0, 0.7);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* أيقونة العين */
+body.dark-mode .material-symbols-outlined {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Remember me & Forgot password */
+body.dark-mode .remember-forgot a {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark-mode .remember-forgot a:hover {
+    color: rgb(138, 43, 226);
+}
+
+/* روابط التسجيل */
+body.dark-mode .register-link a,
+body.dark-mode .login-text a {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark-mode .register-link a:hover,
+body.dark-mode .login-text a:hover {
+    color: rgb(138, 43, 226);
+}
+
+/* للـ Register page */
+body.dark-mode .register-container {
+    background: transparent;
+}
+
+body.dark-mode .register-card {
+    background: rgba(0, 0, 0, 0.4);
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .card-header {
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .card-header h1 {
+    color: #fff;
+}
+
+body.dark-mode .form-section h2 {
+    color: #fff;
+}
+
+body.dark-mode .register-card label {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+body.dark-mode .register-btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+body.dark-mode .register-btn:hover {
+    background: linear-gradient(135deg, #764ba2, #667eea);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+/* Two-Factor Authentication page */
+body.dark-mode .code-box input {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+body.dark-mode .code-box input:focus {
+    border-color: rgb(138, 43, 226);
+    box-shadow: 0 0 10px rgba(138, 43, 226, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-mode .info-text,
+body.dark-mode .resend-text {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+body.dark-mode .resend-text a {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark-mode .resend-text a:hover {
+    color: rgb(138, 43, 226);
+}
+
+body.dark-mode .fake-timer {
+    color: rgba(255, 255, 255, 0.6);
+}
+.card-header{
+    background: transparent;
+}
+/* للشاشات الصغيرة */
+@media (max-width: 767px) {
+    .theme-toggle {
+        top: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .theme-toggle .material-symbols-outlined {
+        font-size: 24px;
+    }
+}
+
+/* حركة سلسة للانتقال */
+body,
+.logo-section,
+.wrapper,
+.input-box input,
+.btn,
+.back-btn,
+.register-card,
+.card-header,
+.theme-toggle {
+    transition: all 0.3s ease;
+}

@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+/*نفس السابق*/
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff0080, #7928ca, #2afadf);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.main-box {
+    display: flex;
+    gap: 30px;
+}
+
+
+.logo-section {
+    width: 380px;
+    height: 480px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+    width: 160px;
+    height: 160px;
+    background: #fff;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35); 
+}
+
+.logo img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}
+
+.logo-section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.logo-section p {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* الجهه اليمني */
+.wrapper {
+    width: 420px;
+    background: transparent; /*خلفيه شفافه*/
+    border: 2px solid rgba(255,255,255,.2);
+    color: #fff;
+    border-radius: 20px; /*حواف دائريه*/
+    padding: 30px 40px; 
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);/*ظلال*/
+}
+ /*تنسيق العنوان*/
+.wrapper h1 {
+    font-size: 30px; /*حجم الخط*/
+    text-align: center;/*توسيط الخط*/
+    margin-bottom: 15px;/*مسافه من اسفل*/
+}
+/*جمله تدخيل ال 6 ارقام*/
+.info-text {
+    text-align: center; /*الكلام بالنص*/
+    font-size: 14px;  /*حجم الخط*/
+    margin-bottom: 25px;/*مسافه من تحت*/
+    opacity: 0.9;/*الشفافيه*/
+}
+
+/* مربعات الادخال */
+.code-box {
+    display: flex;                 /* Flexbox لترتيب الحقول جنب بعض */
+    justify-content: space-between;/* توزيع الحقول على كامل العرض مع مسافات بينها */
+    gap: 10px;                     /* مسافة ثابتة بين كل حقل والثاني */
+    margin-bottom: 30px;           /* مسافة أسفل مجموعة الحقول */
+}
+
+/* تنسيق خانات إدخال كود التحقق */
+.code-box input {
+    width: 50px;                         /* عرض كل خانة */
+    height: 55px;                        /* ارتفاع كل خانة */
+    text-align: center;                  /* توسيط الرقم داخل الخانة */
+    font-size: 22px;                     /* حجم الرقم */
+    font-weight: 600;                    /* حجم الخط*/
+    background: transparent;             /* خلفية شفافة */
+    border: 2px solid rgba(255,255,255,0.35); /* إطار شفاف */
+    border-radius: 12px;                 /* حواف دائرية */
+    color: #fff;                         /* لون النص أبيض */
+    outline: none;                       /* إزالة الإطار الافتراضي */
+    transition: 0.3s;                    /* زمن الحركه*/
+}
+
+/* شكل الخانه عند الدعس عليها*/
+.code-box input:focus {
+    border-color: #fff;                  /* تغيير لون الإطار للأبيض */
+    box-shadow: 0 0 10px rgba(255,255,255,0.6); /* حواف الخانه بتضوي*/
+}
+
+/* زر التأكيد  */
+.btn {
+    width: 100%;                         
+    height: 45px;                        
+    background: #fff;                   
+    border: none;                      
+    border-radius: 40px;                 /* زوايا دائرية */
+    font-size: 16px;                     /* حجم الخط */
+    font-weight: 600;                  
+    cursor: pointer;                     /* مؤشر يد */
+    color: #333;                         /* لون النص غامق */
+    transition: 0.3s;
+    opacity: 0.75;                   
+}
+
+/* تأثير عند المرور على زر  */
+.btn:hover {
+    background: #f0f0f0;                 
+    transform: translateY(-2px);        
+}
+
+
+.resend-text {
+    text-align: center;                  /* توسيط النص */
+    margin-top: 20px;                    /* مسافة من الأعلى */
+    font-size: 14px;                     /* حجم الخط */
+}.resend-text a {
+    color: #00e5ff;          /* لون الرابط */
+    font-weight: 600;
+    text-decoration: none;  /* إزالة الخط */
+    transition: 0.3s;
+}
+
+/* عند المرور (hover) */
+.resend-text a:hover {
+    color: #f800ba;         /* لون مختلف عند المرور */
+    text-decoration: underline;
+}
+
+
+.fake-timer {
+    margin-left: 8px;                    /* مسافة بين النص والرقم */
+    font-weight: 600;                    /* خط عريض */
+    animation: pulse 1s infinite;        /* تشغيل أنيميشن النبض */
+}
+
+/* أنيميشن  للعداد */
+@keyframes pulse {
+    0%   { opacity: 0.4; }               /* بداية بشفافية منخفضة */
+    50%  { opacity: 1; }                 /* وسط الأنيميشن (أوضح) */
+    100% { opacity: 0.4; }               /* الرجوع للشفافية */
+}
+.wrapper:hover,
+.logo-section:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+/* الشاشات الصغيرة */
+@media (max-width: 767px) {
+    body {
+        align-items: flex-start; /* لمنع الضغط العمودي */
+        padding-top: 40px;
+    }
+    .main-box {
+        flex-direction: column;  /* عمود واحد */
+        align-items: center;
+        gap: 20px;
+    }
+    .logo-section {
+        width: 90%;
+        height: auto;
+        padding: 30px 20px;
+    }
+    .wrapper {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
+/* الشاشات الكبير */
+@media (min-width: 992px) {
+    .main-box {
+        flex-direction: row;     /* عمودين */
+    }
+}
